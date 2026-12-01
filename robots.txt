@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://joyful-party-ideas.pages.dev/sitemap.xml
+Sitemap: https://joyfulpartyideas.pages.dev/sitemap.xml
